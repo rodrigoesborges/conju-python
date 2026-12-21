@@ -55,9 +55,9 @@ Projeto ABP da UC Introdução a Programação 1 - UnDF
 - [ ] Transações Correntes por Componente (BCB)
 - [x] Balança Comercial (BCB)
 - [x] Conta Cap. e Financeira por item (FMI/BOP, 5 países AL) *
-- [ ] Dívida Externa Bruta (BCB)
+- [x] Dívida Externa Bruta (BCB)
 - [x] Reservas internacionais (BCB)
-- [ ] Dívida Externa Líquida (BCB)
+- [x] Dívida Externa Líquida (BCB)
 - [ ] Posição Internacional de Investimento - Passivo Externo (BCB)
 - [x] Argentina, Brasil, Chile, Colômbia e México - PIB trimestral
 
